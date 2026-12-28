@@ -1,0 +1,15 @@
+# Breville Joule control app (no-code version).
+# Deploy-to-Cloudflare reads this file: it creates the Worker and the
+# KV namespace below automatically. Manual dashboard deployers don't
+# need this file — see README.md.
+name = "joule-control"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Storage for the Breville session, chosen appliance and PIN hash.
+# The id is a placeholder: Cloudflare fills in a real namespace when
+# deploying from a repo; for `wrangler deploy` by hand, replace it
+# with your namespace id (wrangler kv namespace create RELAY_KV).
+[[kv_namespaces]]
+binding = "RELAY_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
