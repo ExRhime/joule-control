@@ -24,6 +24,32 @@ open it, the app walks you through setup itself.
 Tip: bookmark that address on your phone, or use "Add to Home Screen"
 so it feels like a real app.
 
+## Android app (optional, deluxe edition)
+
+Prefer a real app icon? There's a small Android shell with an
+old-money look — deep racing green, ivory, antique gold, serif type,
+and fade-in animations — that wraps your own joule-control address
+full-screen.
+
+**[Download joule-control.apk](https://github.com/ExRhime/joule-control/releases/download/v1.0/joule-control.apk)**
+(Android 8.0+, about 17 KB)
+
+1. Download the APK on your phone and open it.
+2. Android will ask to allow installs from that app (Chrome/Files) —
+   allow it. This is normal for apps installed outside Google Play.
+3. Open **Joule Control**, enter your app address from the deploy
+   step above (like `https://joule-control.<your-subdomain>.workers.dev`),
+   and tap Enter.
+4. Unlock with your app PIN as usual; it stays signed in on that
+   phone. Long-press anywhere for Reload / Change app address.
+
+Honest fine print: the APK is debug-signed for easy sideloading to
+family, not a Google Play build — Play would need a release keystore,
+an AAB, and a developer account. If a future APK is signed with a
+different key, Android may ask you to uninstall the old one first
+(your web app and PIN are unaffected). Source and build notes:
+[`android/`](android/README.md).
+
 ## Setup inside the app (3 steps, about 2 minutes)
 
 1. **Sign in** with your Breville+ email and password. It's used once
